@@ -1,0 +1,44 @@
+{
+  "source": "https://open-meteo.com/en/docs",
+  "discovery": "Official HTML docs (forecast parameter table normalized to OpenAPI)",
+  "base_url": "https://api.open-meteo.com",
+  "interfaces": [
+    {
+      "method": "GET",
+      "path": "/v1/forecast",
+      "operationId": "getForecast",
+      "summary": "Forecast for coordinates",
+      "parameters": [
+        {
+          "name": "latitude",
+          "in": "query",
+          "required": true,
+          "type": "number",
+          "description": ""
+        },
+        {
+          "name": "longitude",
+          "in": "query",
+          "required": true,
+          "type": "number",
+          "description": ""
+        },
+        {
+          "name": "current",
+          "in": "query",
+          "required": false,
+          "type": "string",
+          "description": ""
+        },
+        {
+          "name": "timezone",
+          "in": "query",
+          "required": false,
+          "type": "string",
+          "description": ""
+        }
+      ],
+      "auth": "none"
+    }
+  ]
+}

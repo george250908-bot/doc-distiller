@@ -1,0 +1,46 @@
+{
+  "source": "https://github.com/github/rest-api-description (api.github.com OpenAPI JSON)",
+  "discovery": "OpenAPI",
+  "base_url": "https://api.github.com",
+  "interfaces": [
+    {
+      "method": "GET",
+      "path": "/users/{username}",
+      "operationId": "users/get-by-username",
+      "summary": "Get a user",
+      "parameters": [
+        {
+          "name": "username",
+          "in": "path",
+          "required": true,
+          "type": "string",
+          "description": "The handle for the GitHub user account."
+        }
+      ],
+      "auth": "none"
+    },
+    {
+      "method": "GET",
+      "path": "/repos/{owner}/{repo}",
+      "operationId": "repos/get",
+      "summary": "Get a repository",
+      "parameters": [
+        {
+          "name": "owner",
+          "in": "path",
+          "required": true,
+          "type": "string",
+          "description": "The account owner of the repository. The name is not case sensitive."
+        },
+        {
+          "name": "repo",
+          "in": "path",
+          "required": true,
+          "type": "string",
+          "description": "The name of the repository without the `.git` extension. The name is not case sensitive."
+        }
+      ],
+      "auth": "none"
+    }
+  ]
+}
